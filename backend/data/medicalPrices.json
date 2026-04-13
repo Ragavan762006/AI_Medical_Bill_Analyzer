@@ -1,0 +1,32 @@
+{
+  "room_charges": {
+    "general_ward": { "min": 800, "max": 2000, "unit": "per day" },
+    "semi_private": { "min": 2500, "max": 5000, "unit": "per day" },
+    "private_room": { "min": 6000, "max": 12000, "unit": "per day" },
+    "icu": { "min": 15000, "max": 35000, "unit": "per day" },
+    "deluxe": { "min": 15000, "max": 40000, "unit": "per day" }
+  },
+  "consultation": {
+    "gp": { "min": 300, "max": 1000, "unit": "per visit" },
+    "specialist": { "min": 800, "max": 2500, "unit": "per visit" },
+    "emergency": { "min": 1500, "max": 5000, "unit": "per visit" }
+  },
+  "lab_tests": {
+    "cbc": { "min": 300, "max": 600 },
+    "lipid_profile": { "min": 600, "max": 1200 },
+    "liver_function_test": { "min": 800, "max": 1500 },
+    "thyroid_profile": { "min": 500, "max": 1200 },
+    "blood_sugar": { "min": 100, "max": 300 },
+    "mri_brain": { "min": 5000, "max": 12000 },
+    "ct_scan_abdomen": { "min": 4000, "max": 9000 },
+    "x_ray_chest": { "min": 400, "max": 800 }
+  },
+  "common_procedures": {
+    "cataract_surgery": { "min": 25000, "max": 80000 },
+    "appendectomy": { "min": 40000, "max": 120000 },
+    "hernia_repair": { "min": 45000, "max": 150000 },
+    "normal_delivery": { "min": 30000, "max": 100000 },
+    "c_section": { "min": 60000, "max": 180000 },
+    "angioplasty": { "min": 150000, "max": 400000 }
+  }
+}
